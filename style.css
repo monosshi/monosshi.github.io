@@ -99,14 +99,6 @@ h1{font:700 clamp(62px,8vw,104px)/.99 var(--font-display);letter-spacing:-6px;ma
 .project-content p{color:var(--muted);font-size:14px;line-height:1.85;margin-top:8px;min-height:62px}
 .project-content .tag-list{margin-top:13px}
 .project-link{display:inline-block;margin-top:19px;font-size:13px;font-weight:700;color:#c7b7ff}.project-link span{color:var(--cyan);padding-left:5px}
-.github-cta{display:flex;align-items:center;gap:16px;margin-top:22px;padding:18px 22px;border:1px solid var(--line);border-radius:15px;background:linear-gradient(110deg,rgba(24,27,55,.85),rgba(15,18,38,.8));transition:border-color .25s,background .25s}
-.github-cta:hover{border-color:rgba(165,138,255,.45);background:linear-gradient(110deg,rgba(34,32,72,.9),rgba(18,20,44,.85))}
-.github-icon{flex:none;width:44px;height:44px;display:grid;place-items:center;border-radius:12px;background:rgba(155,123,255,.14);border:1px solid rgba(165,138,255,.2);color:#e6defc}
-.github-text{display:grid;flex:1}
-.github-text strong{font:600 16px var(--font-display)}
-.github-text small{font-size:13px;color:var(--muted)}
-.github-arrow{font-size:20px;color:var(--cyan);transition:transform .25s}
-.github-cta:hover .github-arrow{transform:translate(3px,-3px)}
 .experience-card{display:grid;grid-template-columns:100px 1fr 100px;gap:25px;padding:27px;border:1px solid var(--line);border-radius:15px;background:linear-gradient(110deg,rgba(24,27,55,.85),rgba(15,18,38,.8))}
 .experience-date,.experience-type{font-size:11px;letter-spacing:1.3px;color:#b49aff;font-weight:700;padding-top:5px}
 .experience-type{text-align:right;color:#7d829f}
